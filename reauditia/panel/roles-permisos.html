@@ -567,6 +567,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roles y permisos
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="roles-permisos.html" class="md-nav__link md-nav__link--active">
         
   
@@ -583,6 +601,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-compartido-a-formularios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso compartido a formularios
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1493,6 +1541,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#acceso-compartido-a-formularios" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Acceso compartido a formularios
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -1522,7 +1589,7 @@
 <tr>
 <td>Supervisor</td>
 <td>Revisar el trabajo asignado</td>
-<td>Abrir formularios, cargar ficheros, consultar resultados e informes</td>
+<td>Abrir formularios, cargar ficheros para auditoría automática o manual, auditar manualmente y consultar resultados e informes</td>
 </tr>
 <tr>
 <td>Administrador</td>
@@ -1537,12 +1604,24 @@
 </tbody>
 </table>
 <p>Una opción puede estar limitada además por la organización o por la configuración del formulario.</p>
+<p>La carga para auditoría automática y el trabajo de auditoría manual corresponden
+al Supervisor. Administrador y Superadmin configuran el trabajo y consultan los
+resultados según sus permisos; esos roles no ejecutan auditorías directamente.</p>
 <p>El registro crea la cuenta con rol <strong>Supervisor</strong>. El cambio a Administrador debe solicitarse mediante <strong>Soporte</strong> en el menú.</p>
 <p>Esta indicación se refiere al Administrador de la propia organización. Superadmin
 corresponde a la administración global del servicio y no se obtiene con el registro.</p>
 <p>El borrado definitivo está reservado a Superadmin; ser Administrador de una
 organización no concede ese permiso. Consulta <a href="borrado_organizaciones.html">Borrado de organizaciones</a>
 para revisar su alcance irreversible y las condiciones de confirmación.</p>
+<h2 id="acceso-compartido-a-formularios">Acceso compartido a formularios<a class="headerlink" href="#acceso-compartido-a-formularios" title="Permanent link">&para;</a></h2>
+<p>Un Supervisor puede acceder a sus formularios y a los que le asigne la
+administración dentro de su organización. Ese acceso incluye cargas, auditorías
+manuales, resultados, fichas y exportaciones del formulario.</p>
+<p>El propietario conserva su acceso. Las asignaciones adicionales no conceden
+administración ni borrado, ni cambian la autoría de los datos anteriores. Un
+Administrador de la organización o un Superadmin gestiona la lista de
+<strong>Supervisores autorizados</strong>; consulta
+<a href="formularios.html#formularios-compartidos">Formularios compartidos</a>.</p>
 <div class="admonition warning">
 <p class="admonition-title">Permiso insuficiente</p>
 <p>No intentes acceder mediante una dirección guardada si la opción no aparece en el menú. Solicita mediante <strong>Soporte</strong> que comprueben tu rol.</p>

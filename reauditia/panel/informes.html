@@ -922,6 +922,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#auditorias-automaticas-y-manuales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Auditorías automáticas y manuales
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#resultado-de-formulario" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1581,6 +1592,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#auditorias-automaticas-y-manuales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Auditorías automáticas y manuales
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#resultado-de-formulario" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1643,6 +1665,31 @@
 
 <h1 id="informes">Informes<a class="headerlink" href="#informes" title="Permanent link">&para;</a></h1>
 <p>Los informes permiten consultar y descargar los resultados de los formularios.</p>
+<h2 id="auditorias-automaticas-y-manuales">Auditorías automáticas y manuales<a class="headerlink" href="#auditorias-automaticas-y-manuales" title="Permanent link">&para;</a></h2>
+<p>Los CSV de audio de <strong>Resultado de Formulario</strong> y <strong>Fichas de Evaluación</strong>
+reúnen ambas modalidades para el periodo elegido. La columna <strong>modalidad</strong>
+identifica cada fila como <strong>Automática</strong> o <strong>Manual</strong>. El acceso de un Supervisor
+incluye los formularios propios y los que tenga asignados.</p>
+<p>Solo se publican las auditorías manuales finalizadas. Las pendientes, los
+borradores y las caducadas no se incluyen en tablas, CSV, gráficas ni fichas.
+La fecha de auditoría de una manual es su finalización; la fecha de carga se
+conserva por separado. Tenlo en cuenta al elegir el periodo.</p>
+<p>Los CSV incluyen los metadatos registrados al cargar cada grabación. Las
+columnas <strong>cargado_por</strong> y <strong>finalizado_por</strong> muestran el correo de acceso de
+cada usuario. Si falta esa referencia, la celda queda vacía.</p>
+<p>El resultado conserva las respuestas y la autoría de carga, guardado y
+finalización. La puntuación usa el informe vigente. Editar su diseño puede
+recalcular la nota sin modificar las respuestas cerradas.</p>
+<p>En Insights/Metabase, la modalidad acompaña a los resultados cuando la
+publicación analítica del formulario está habilitada. La disponibilidad depende
+de esa publicación; no basta con haber guardado un borrador.</p>
+<p>En Metabase, la columna <strong>modalidad</strong> contiene <strong>manual</strong> para las auditorías
+manuales y queda vacía para las automáticas.</p>
+<p>La duración del audio se publica en segundos también en las auditorías manuales.
+El detalle técnico <code>autoria_respuestas</code> conserva quién guardó cada respuesta y
+cuándo; permanece disponible para trazabilidad y se oculta por defecto en las tablas.</p>
+<p>Consulta <a href="formularios.html#auditoria-manual-de-grabaciones">Auditoría manual de grabaciones</a>
+para conocer la carga, el guardado y la fecha límite.</p>
 <h2 id="resultado-de-formulario">Resultado de Formulario<a class="headerlink" href="#resultado-de-formulario" title="Permanent link">&para;</a></h2>
 <p>Esta descarga está disponible para el perfil Supervisor.</p>
 <ol>
@@ -1670,7 +1717,7 @@
 <h2 id="visualizacion-de-datos-de-formularios">Visualización de Datos de Formularios<a class="headerlink" href="#visualizacion-de-datos-de-formularios" title="Permanent link">&para;</a></h2>
 <p>Esta vista ofrece una lectura general de la actividad del formulario:</p>
 <ol>
-<li>Selecciona un rango de hasta 90 días, el formulario y, si existen, los metadatos.</li>
+<li>Selecciona un rango de hasta 90 días, el formulario y, si existen, los metadatos. Usa <strong>Modalidad</strong> para acotar la visualización.</li>
 <li>Consulta las auditorías realizadas por día.</li>
 <li>Selecciona una barra para centrar el análisis en ese formulario.</li>
 <li>Revisa el resultado por cada comprobación de la auditoría.</li>
