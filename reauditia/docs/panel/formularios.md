@@ -26,9 +26,10 @@ No cierres la ventana mientras la propia pantalla indique que la carga local sig
 ## Formularios compartidos
 
 El propietario conserva su acceso al formulario. Un Administrador de su
-organización o un Superadmin puede abrir **Supervisores autorizados**, pulsar
-**Editar accesos**, seleccionar otros Supervisores de la misma organización y
-confirmar con **Guardar accesos**.
+organización o un Superadmin puede pulsar el lápiz junto a **Supervisores
+autorizados**. En la ventana, selecciona los Supervisores de la misma
+organización y pulsa **Guardar** abajo a la derecha. Pulsa **Esc** o
+**Cancelar** para cerrar y descartar la selección pendiente.
 
 Los Supervisores asignados pueden abrir el formulario, cargar ficheros, trabajar
 en las auditorías manuales y consultar resultados, fichas y exportaciones.
@@ -43,9 +44,12 @@ su propietario o las atribuciones de los resultados anteriores.
 2. En la sección **Subir ficheros**, situada después de los ítems del formulario,
    verás **Automática** seleccionada por defecto. Marca **Manual** en los
    botones de opción de **Tipo de auditoría**.
-3. Selecciona las grabaciones nuevas y pulsa **Subir para auditoría manual**.
-4. La bandeja aparece al seleccionar **Manual**. Espera a que termine la subida
-   y se confirme la disponibilidad de la grabación para poder auditarla.
+3. Arrastra las grabaciones nuevas a la zona de carga o pulsa en ella para
+   seleccionarlas desde tu equipo. Completa los metadatos del formulario, si
+   están configurados, y pulsa el botón de subida para auditoría manual.
+4. Sigue el progreso de cada fichero. La bandeja aparece al seleccionar
+   **Manual**. Cuando se confirme la disponibilidad, podrás abrir la grabación
+   desde su fila.
 
 La modalidad se fija para esa carga. Los resultados anteriores no se convierten
 en auditorías manuales al cambiar el selector.

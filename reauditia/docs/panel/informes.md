@@ -4,18 +4,22 @@ Los informes permiten consultar y descargar los resultados de los formularios.
 
 ## Auditorías automáticas y manuales
 
-Los resultados de audio indican si la auditoría es **Automática** o **Manual**.
-Utiliza el filtro de modalidad en las vistas y descargas que lo ofrecen para
-consultarlas juntas o por separado. El acceso de un Supervisor incluye los
-formularios propios y los que tenga asignados.
+Los CSV de audio de **Resultado de Formulario** y **Fichas de Evaluación**
+reúnen ambas modalidades para el periodo elegido. La columna **modalidad**
+identifica cada fila como **Automática** o **Manual**. El acceso de un Supervisor
+incluye los formularios propios y los que tenga asignados.
 
 Solo se publican las auditorías manuales finalizadas. Las pendientes, los
 borradores y las caducadas no se incluyen en tablas, CSV, gráficas ni fichas.
 La fecha de auditoría de una manual es su finalización; la fecha de carga se
 conserva por separado. Tenlo en cuenta al elegir el periodo.
 
+Los CSV incluyen los metadatos registrados al cargar cada grabación. Las
+columnas **cargado_por** y **finalizado_por** muestran el correo de acceso de
+cada usuario. Si falta esa referencia, la celda queda vacía.
+
 El resultado conserva las respuestas y la autoría de carga, guardado y
-finalización. La puntuación usa el informe vigente: editar su diseño puede
+finalización. La puntuación usa el informe vigente. Editar su diseño puede
 recalcular la nota sin modificar las respuestas cerradas.
 
 En Insights/Metabase, la modalidad acompaña a los resultados cuando la
@@ -64,7 +68,7 @@ Esta vista muestra los informes asignados al Supervisor.
 
 Esta vista ofrece una lectura general de la actividad del formulario:
 
-1. Selecciona un rango de hasta 90 días, el formulario y, si existen, los metadatos.
+1. Selecciona un rango de hasta 90 días, el formulario y, si existen, los metadatos. Usa **Modalidad** para acotar la visualización.
 2. Consulta las auditorías realizadas por día.
 3. Selecciona una barra para centrar el análisis en ese formulario.
 4. Revisa el resultado por cada comprobación de la auditoría.
