@@ -10,6 +10,10 @@ Un formulario define qué comprobaciones se aplican a los ficheros y cómo se pr
 
 ## Cargar ficheros manualmente
 
+Esta sección describe la carga que inicia el procesamiento de los ficheros.
+Para escuchar y responder tú mismo una grabación, consulta
+[Auditoría manual de grabaciones](#auditoria-manual-de-grabaciones).
+
 1. Comprueba que estás en el formulario correcto.
 2. Completa los metadatos que haya configurado el administrador. Un campo bloqueado solo admite sus valores disponibles; uno abierto permite escribir otro valor.
 3. Selecciona o arrastra los ficheros admitidos. Puedes preparar cargas separadas con distintos metadatos para comparar después sus resultados.
@@ -19,10 +23,123 @@ Un formulario define qué comprobaciones se aplican a los ficheros y cómo se pr
 
 No cierres la ventana mientras la propia pantalla indique que la carga local sigue en curso. Una carga aceptada todavía puede necesitar procesamiento posterior.
 
+## Formularios compartidos
+
+El propietario conserva su acceso al formulario. Un Administrador de su
+organización o un Superadmin puede pulsar el lápiz junto a **Supervisores
+autorizados**. En la ventana, selecciona los Supervisores de la misma
+organización y pulsa **Guardar** abajo a la derecha. Pulsa **Esc** o
+**Cancelar** para cerrar y descartar la selección pendiente.
+
+Los Supervisores asignados pueden abrir el formulario, cargar ficheros, trabajar
+en las auditorías manuales y consultar resultados, fichas y exportaciones.
+Compartir no concede permisos para administrar o borrar el formulario, ni cambia
+su propietario o las atribuciones de los resultados anteriores.
+
+## Auditoría manual de grabaciones
+
+### Subir un audio para auditar
+
+1. Accede como Supervisor y abre un formulario de audio al que tengas acceso.
+2. En la sección **Subir ficheros**, situada después de los ítems del formulario,
+   verás **Automática** seleccionada por defecto. Marca **Manual** en los
+   botones de opción de **Tipo de auditoría**.
+3. Arrastra las grabaciones nuevas a la zona de carga o pulsa en ella para
+   seleccionarlas desde tu equipo. Completa los metadatos del formulario, si
+   están configurados, y pulsa el botón de subida para auditoría manual.
+4. Sigue el progreso de cada fichero. La bandeja aparece al seleccionar
+   **Manual**. Cuando se confirme la disponibilidad, podrás abrir la grabación
+   desde su fila.
+
+La modalidad se fija para esa carga. Los resultados anteriores no se convierten
+en auditorías manuales al cambiar el selector.
+
+**Automática** y **Manual** son modalidades de cada carga en un formulario de
+audio; no son tipos distintos de formulario ni requieren preguntas distintas.
+En **Automática** se oculta la bandeja manual y se muestran los controles de
+**Modo de carga**, para subir archivos por separado o unirlos en un único audio.
+
+La opción Manual solo está disponible cuando todos los ítems activos son Sí/No
+o tienen una lista de respuestas válida. Si hay ítems incompatibles, la pantalla
+los identifica para que la administración revise el formulario. Las preguntas y
+opciones de cada grabación se conservan tal como estaban al subirla.
+
+La auditoría manual no exige saldo ni consume cuotas de procesamiento. No inicia
+transcripción ni evaluación automática, ni activa sus notificaciones de resultados.
+
+### Guardar y retomar un borrador
+
+1. Marca **Manual** para consultar pendientes, borradores y caducadas. La bandeja
+   tiene las columnas **Nombre**, **Estado** y **Acción**. Revisa la fecha límite
+   y el estado: borrador, ocupado o confirmando subida, entre otros.
+2. Pulsa **Auditar** en la fila de una grabación disponible. Se abre una ventana
+   con el reproductor y todas las preguntas. El botón no está disponible mientras
+   se confirma la subida, si otra ventana la ocupa o si ha finalizado o caducado.
+3. Escucha el audio y selecciona las respuestas disponibles. **No aplica** solo
+   se puede elegir si está incluido en la lista de ese ítem.
+4. Cada respuesta se guarda automáticamente en el mismo borrador, aunque queden
+   preguntas sin responder. Los cambios posteriores actualizan ese borrador.
+   Elegir **Sin responder** elimina la respuesta guardada de ese ítem.
+5. Comprueba el indicador **Guardando**, **Guardado** o el aviso de error. Si falla
+   la conexión, usa **Reintentar**; un error no significa que el cambio se haya
+   guardado. El indicador es un estado, no un botón. No hay botón **Guardar
+   borrador**.
+6. Para salir, pulsa **Salir** o la tecla **Esc**. La ventana espera a confirmar los cambios pendientes;
+   si falla el guardado, permanece abierta para que puedas reintentarlo.
+
+Las respuestas confirmadas como **Guardado** se conservan al cerrar y otro
+Supervisor autorizado puede retomarlas cuando la grabación quede libre. Cerrar
+el navegador con cambios pendientes puede perder esos últimos cambios. Mantener
+abierta la ventana renueva temporalmente la ocupación; esa renovación no guarda
+respuestas ni amplía el plazo de la auditoría.
+
+Solo una ventana puede editar una grabación a la vez, incluso si las dos
+pertenecen al mismo usuario. Si pierdes la conexión o se cierra la ventana sin
+liberar la ocupación, espera a que caduque y vuelve a abrirla. Ante un aviso de
+conflicto, consulta de nuevo el estado antes de seguir respondiendo.
+
+### Finalizar y consultar el resultado
+
+La duración del audio se obtiene al cargarlo. Si un borrador anterior aún no
+la tiene, el reproductor la mide y la guarda sin cambiar tus respuestas.
+**Finalizar** espera a que se confirme también esa duración; si falla, puedes
+reintentar sin perder las respuestas confirmadas. **Salir/Esc** espera una
+confirmación de duración ya iniciada y permite conservar el borrador aunque
+la medición todavía no esté disponible.
+
+El autoguardado no publica resultados, aunque ya estén respondidos todos los
+ítems. **Finalizar**, situado a la derecha, sigue siendo una acción explícita:
+espera al guardado pendiente y exige responder todos los ítems. La finalización publica un único
+resultado y deja las respuestas cerradas a cambios. Se registra quién cargó la
+grabación, quién hizo el último cambio guardado en cada respuesta y quién
+finalizó, con sus fechas.
+
+La puntuación se calcula con el informe vigente y la misma lógica de las
+auditorías automáticas. Un cambio posterior del informe puede modificar la
+puntuación sin alterar las respuestas finalizadas.
+
+Solo las auditorías finalizadas aparecen en resultados, CSV, visualizaciones,
+fichas y publicación analítica. Los borradores se consultan en la bandeja de
+auditoría. Consulta [Informes](informes.md#auditorias-automaticas-y-manuales) para
+distinguir modalidades y fechas.
+
+### Fecha límite y retirada del audio
+
+Cada grabación dispone de **15 días desde su carga**. Escucharla, guardar un
+borrador o retomarla no amplía ese plazo. Una auditoría caducada no puede
+continuarse ni finalizarse.
+
+Al finalizar o caducar se retira el acceso al audio; su eliminación física se
+gestiona en segundo plano. Una auditoría finalizada conserva sus respuestas y
+su resultado aunque el audio ya no esté disponible. La bandeja muestra las
+caducadas para que puedas conocer su estado.
+
 ## Unir varios audios en una sola carga
 
 En los formularios de audio puedes activar **Unir en un único audio** para
 evaluar varios segmentos consecutivos como una sola conversación.
+
+Esta preparación corresponde a la carga Automática.
 
 1. Completa todos los metadatos obligatorios del formulario.
 2. Activa **Unir en un único audio** y selecciona al menos dos segmentos MP3 o
