@@ -48,9 +48,9 @@ su propietario o las atribuciones de los resultados anteriores.
 3. Arrastra las grabaciones nuevas a la zona de carga o pulsa en ella para
    seleccionarlas desde tu equipo. Completa los metadatos del formulario, si
    están configurados, y pulsa el botón de subida para auditoría manual.
-4. Sigue el progreso de cada fichero. La bandeja aparece al seleccionar
-   **Manual**. Cuando se confirme la disponibilidad, podrás abrir la grabación
-   desde su fila.
+4. Sigue el progreso de cada fichero. La bandeja está visible mientras la
+   modalidad **Manual** está seleccionada, también si es la única disponible.
+   Cuando se confirme la disponibilidad, podrás abrir la grabación desde su fila.
 
 La modalidad se fija para esa carga. Los resultados anteriores no se convierten
 en auditorías manuales al cambiar el selector.
@@ -76,8 +76,8 @@ transcripción ni evaluación automática, ni activa sus notificaciones de resul
 
 1. Selecciona **Manual**, si el formulario ofrece ambas modalidades, para consultar
    pendientes, borradores y caducadas. Si solo muestra **Manual**, su bandeja ya
-   aparece al abrir el formulario. La bandeja
-   tiene las columnas **Nombre**, **Estado** y **Acción**. Revisa la fecha límite
+   aparece al abrir el formulario. La bandeja tiene las columnas **Nombre**,
+   **Estado** y **Acción**. Revisa la fecha límite
    y el estado: borrador, ocupado o confirmando subida, entre otros.
 2. Pulsa **Auditar** en la fila de una grabación disponible. Se abre una ventana
    con el reproductor y todas las preguntas. El botón no está disponible mientras
@@ -143,10 +143,10 @@ caducadas para que puedas conocer su estado.
 
 ## Unir varios audios en una sola carga
 
-En los formularios de audio puedes activar **Unir en un único audio** para
-evaluar varios segmentos consecutivos como una sola conversación.
-
-Esta preparación corresponde a la carga Automática.
+Si el formulario ofrece la modalidad **Automática**, puedes seleccionarla y
+activar **Unir en un único audio** para evaluar varios segmentos consecutivos
+como una sola conversación. Si solo ofrece **Manual**, estos controles no se
+muestran.
 
 1. Completa todos los metadatos obligatorios del formulario.
 2. Activa **Unir en un único audio** y selecciona al menos dos segmentos MP3 o
