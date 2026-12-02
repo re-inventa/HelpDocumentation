@@ -19,7 +19,8 @@ La modalidad Manual de un formulario de audio no exige saldo ni consume cuotas
 de procesamiento. Cargar, escuchar, guardar borradores y finalizar no generan
 cargos por procesamiento automático.
 
-La modalidad se elige para cada nueva carga. Consulta
+Si el formulario ofrece ambas modalidades, puedes elegir una para cada nueva
+carga. Si ofrece una sola, queda seleccionada al abrirlo. Consulta
 [Auditoría manual de grabaciones](formularios.md#auditoria-manual-de-grabaciones)
 para revisar sus controles y plazo.
 
