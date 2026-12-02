@@ -941,6 +941,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Resultado de Formulario">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#evidencias-con-marca-temporal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evidencias con marca temporal
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1611,6 +1628,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Resultado de Formulario">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#evidencias-con-marca-temporal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evidencias con marca temporal
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1700,6 +1734,63 @@ para conocer la carga, el guardado y la fecha límite.</p>
 </ol>
 <p>En formularios documentales con campos de lista, la descarga puede ser un ZIP con un CSV principal y un CSV separado por cada lista.</p>
 <p>En formularios de auditoría también pueden aparecer descargas separadas para comprobaciones de rebatimiento.</p>
+<h3 id="evidencias-con-marca-temporal">Evidencias con marca temporal<a class="headerlink" href="#evidencias-con-marca-temporal" title="Permanent link">&para;</a></h3>
+<p>Un Supervisor puede consultar los formularios de audio propios y los que tenga
+asignados.</p>
+<ol>
+<li>Abre <strong>Informes &gt; Resultado de formulario</strong> y selecciona el formulario y el
+   rango de fechas.</li>
+<li>Pulsa <strong>Consultar resultados</strong>. Busca la grabación y selecciona <strong>Ver resultado</strong>.</li>
+<li>Revisa el valor del ítem, su justificación si está disponible y las citas.
+   Pulsa <strong>Copiar</strong> junto a un intervalo y busca ese tramo en tu copia del audio.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Indicación</th>
+<th>Qué significa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dato extraído</strong></td>
+<td>La auditoría propone un valor y muestra las citas que lo respaldan.</td>
+</tr>
+<tr>
+<td><strong>Dato incierto</strong></td>
+<td>Las citas aportan información, pero la auditoría no puede proponer un valor con suficiente confianza.</td>
+</tr>
+<tr>
+<td><strong>Dato no encontrado</strong></td>
+<td>El procesamiento no encontró el dato en la grabación.</td>
+</tr>
+<tr>
+<td><strong>Sin ubicación temporal</strong></td>
+<td>La cita está disponible, pero no se pudo localizar un intervalo fiable.</td>
+</tr>
+<tr>
+<td><strong>Sin evidencias para esta ejecución</strong></td>
+<td>Ese resultado se guardó sin evidencias.</td>
+</tr>
+<tr>
+<td><strong>No aplica: auditoría manual</strong></td>
+<td>Las respuestas proceden de una auditoría manual.</td>
+</tr>
+</tbody>
+</table>
+<p>Por ejemplo, el ítem <strong>Correo electrónico</strong> podría devolver
+<code>ana.ejemplo@example.invalid</code> a partir de dos citas en una llamada ficticia:</p>
+<ul>
+<li><strong>00:42–00:46</strong> · «Mi correo es Ana punto ejemplo».</li>
+<li><strong>00:49–00:51</strong> · «Arroba example punto invalid».</li>
+</ul>
+<p>Copia ambos intervalos y escucha esos tramos para confirmar el correo completo.
+Las marcas indican cuánto tiempo ha transcurrido desde el inicio del audio.</p>
+<p>Si hubo reintentos, para cada ítem se muestra su último resultado guardado
+dentro del periodo. Si un reintento solo actualizó algunos ítems, los demás
+conservan su último resultado disponible. En <strong>Generar CSV</strong>, los ítems
+exportados con evidencias tienen juntas las columnas de valor, justificación y
+evidencias, con las citas y sus intervalos en una sola celda.</p>
 <h2 id="fichas-de-evaluacion">Fichas de Evaluación<a class="headerlink" href="#fichas-de-evaluacion" title="Permanent link">&para;</a></h2>
 <p>Esta vista muestra los informes asignados al Supervisor.</p>
 <ol>
@@ -1724,6 +1815,14 @@ para conocer la carga, el guardado y la fecha límite.</p>
 </ol>
 <h2 id="panel-analitico-adicional">Panel analítico adicional<a class="headerlink" href="#panel-analitico-adicional" title="Permanent link">&para;</a></h2>
 <p>Algunas organizaciones disponen de un enlace adicional en el menú. Se abre en otra pestaña y respeta la información habilitada para la cuenta.</p>
+<p>Cuando las vistas de evidencias estén habilitadas para tus formularios en Metabase:</p>
+<ul>
+<li><strong>Resultados por audio</strong> reúne en una fila los valores de la grabación y las
+  citas de sus ítems. Úsala para revisar varios campos del mismo audio.</li>
+<li><strong>Detalle de evidencias</strong> muestra una fila por cita. Permite filtrar por
+  ítem o estado y ver el inicio y el fin de cada tramo. <strong>Dato no encontrado</strong>
+  aparece como una fila sin cita ni intervalo.</li>
+</ul>
 <p>Si los totales no coinciden con una descarga, comprueba que ambas consultas usan el mismo formulario, periodo y filtros y que todos los ficheros están en estado final.</p>
 
 
