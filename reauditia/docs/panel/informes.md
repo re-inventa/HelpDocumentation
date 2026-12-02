@@ -49,6 +49,41 @@ En formularios documentales con campos de lista, la descarga puede ser un ZIP co
 
 En formularios de auditoría también pueden aparecer descargas separadas para comprobaciones de rebatimiento.
 
+### Evidencias con marca temporal
+
+Un Supervisor puede consultar los formularios de audio propios y los que tenga
+asignados.
+
+1. Abre **Informes > Resultado de formulario** y selecciona el formulario y el
+   rango de fechas.
+2. Pulsa **Consultar resultados**. Busca la grabación y selecciona **Ver resultado**.
+3. Revisa el valor del ítem, su justificación si está disponible y las citas.
+   Pulsa **Copiar** junto a un intervalo y busca ese tramo en tu copia del audio.
+
+| Indicación | Qué significa |
+| --- | --- |
+| **Dato extraído** | La auditoría propone un valor y muestra las citas que lo respaldan. |
+| **Dato incierto** | Las citas aportan información, pero la auditoría no puede proponer un valor con suficiente confianza. |
+| **Dato no encontrado** | El procesamiento no encontró el dato en la grabación. |
+| **Sin ubicación temporal** | La cita está disponible, pero no se pudo localizar un intervalo fiable. |
+| **Sin evidencias para esta ejecución** | Ese resultado se guardó sin evidencias. |
+| **No aplica: auditoría manual** | Las respuestas proceden de una auditoría manual. |
+
+Por ejemplo, el ítem **Correo electrónico** podría devolver
+`ana.ejemplo@example.invalid` a partir de dos citas en una llamada ficticia:
+
+- **00:42–00:46** · «Mi correo es Ana punto ejemplo».
+- **00:49–00:51** · «Arroba example punto invalid».
+
+Copia ambos intervalos y escucha esos tramos para confirmar el correo completo.
+Las marcas indican cuánto tiempo ha transcurrido desde el inicio del audio.
+
+Si hubo reintentos, para cada ítem se muestra su último resultado guardado
+dentro del periodo. Si un reintento solo actualizó algunos ítems, los demás
+conservan su último resultado disponible. En **Generar CSV**, los ítems
+exportados con evidencias tienen juntas las columnas de valor, justificación y
+evidencias, con las citas y sus intervalos en una sola celda.
+
 ## Fichas de Evaluación
 
 Esta vista muestra los informes asignados al Supervisor.
@@ -76,5 +111,13 @@ Esta vista ofrece una lectura general de la actividad del formulario:
 ## Panel analítico adicional
 
 Algunas organizaciones disponen de un enlace adicional en el menú. Se abre en otra pestaña y respeta la información habilitada para la cuenta.
+
+Cuando las vistas de evidencias estén habilitadas para tus formularios en Metabase:
+
+- **Resultados por audio** reúne en una fila los valores de la grabación y las
+  citas de sus ítems. Úsala para revisar varios campos del mismo audio.
+- **Detalle de evidencias** muestra una fila por cita. Permite filtrar por
+  ítem o estado y ver el inicio y el fin de cada tramo. **Dato no encontrado**
+  aparece como una fila sin cita ni intervalo.
 
 Si los totales no coinciden con una descarga, comprueba que ambas consultas usan el mismo formulario, periodo y filtros y que todos los ficheros están en estado final.
