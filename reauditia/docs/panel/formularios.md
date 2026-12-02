@@ -122,6 +122,18 @@ pertenecen al mismo usuario. Si pierdes la conexión o se cierra la ventana sin
 liberar la ocupación, espera a que caduque y vuelve a abrirla. Ante un aviso de
 conflicto, consulta de nuevo el estado antes de seguir respondiendo.
 
+### Agrupar las preguntas por informe
+
+Si tienes acceso a algún informe del formulario, puedes elegirlo en
+**Agrupar por informe**, junto al reproductor. Las preguntas se organizan por
+las categorías y subcategorías de ese informe. Pulsa una sección para abrirla
+o cerrarla. Su contador indica cuántas preguntas has respondido.
+
+Las preguntas que el informe deja fuera aparecen al final, en **Otros**.
+También debes responderlas para finalizar. Puedes cambiar de informe o volver a
+**Orden del formulario** en cualquier momento. Las respuestas y los guardados
+en curso se conservan al cambiar de vista.
+
 ### Finalizar y consultar el resultado
 
 La duración del audio se obtiene al cargarlo. Si un borrador anterior aún no
