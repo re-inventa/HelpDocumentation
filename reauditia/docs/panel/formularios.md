@@ -36,6 +36,23 @@ en las auditorías manuales y consultar resultados, fichas y exportaciones.
 Compartir no concede permisos para administrar o borrar el formulario, ni cambia
 su propietario o las atribuciones de los resultados anteriores.
 
+## Activar evidencias con marca temporal
+
+Si puedes editar el formulario de audio, abre el bloque **Prompts** y usa el
+interruptor **Activar edición de prompts**. Marca **Obtener evidencias con
+marca temporal** en los ítems que quieras verificar después en la grabación.
+
+Si el ajuste se aplica conjuntamente a varios ítems, se abre una ventana con
+los nombres afectados. Pulsa **Activar para los N** (el botón indica el número
+de ítems) para confirmar o **Cancelar** para salir. Si un ítem del grupo no es
+compatible, la ventana indica el motivo. Para retirar el ajuste conjunto,
+desmarca la casilla y confirma con **Desactivar para los N**.
+
+El ajuste se guarda para ese formulario y se aplica a los siguientes
+procesamientos automáticos. Si el mismo ítem aparece en otro formulario, se
+configura de forma independiente. Para ver las citas y copiar sus intervalos,
+consulta [Evidencias con marca temporal](informes.md#evidencias-con-marca-temporal).
+
 ## Auditoría manual de grabaciones
 
 ### Subir un audio para auditar
