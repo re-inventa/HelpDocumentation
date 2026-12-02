@@ -42,8 +42,9 @@ su propietario o las atribuciones de los resultados anteriores.
 
 1. Accede como Supervisor y abre un formulario de audio al que tengas acceso.
 2. En la sección **Subir ficheros**, situada después de los ítems del formulario,
-   verás **Automática** seleccionada por defecto. Marca **Manual** en los
-   botones de opción de **Tipo de auditoría**.
+   consulta **Tipo de auditoría**. Si aparecen ambas opciones, **Automática**
+   está seleccionada inicialmente: marca **Manual**. Si el formulario muestra
+   solo **Manual**, ya estará seleccionada.
 3. Arrastra las grabaciones nuevas a la zona de carga o pulsa en ella para
    seleccionarlas desde tu equipo. Completa los metadatos del formulario, si
    están configurados, y pulsa el botón de subida para auditoría manual.
@@ -56,6 +57,10 @@ en auditorías manuales al cambiar el selector.
 
 **Automática** y **Manual** son modalidades de cada carga en un formulario de
 audio; no son tipos distintos de formulario ni requieren preguntas distintas.
+Según la configuración del formulario, puede aparecer solo **Automática**, solo
+**Manual** o ambas opciones. Cuando aparece una sola, queda seleccionada al
+abrir el formulario. Sin una modalidad configurada se muestran ambas y se inicia
+en **Automática**. Este ajuste no convierte ni elimina las auditorías anteriores.
 En **Automática** se oculta la bandeja manual y se muestran los controles de
 **Modo de carga**, para subir archivos por separado o unirlos en un único audio.
 
@@ -69,7 +74,9 @@ transcripción ni evaluación automática, ni activa sus notificaciones de resul
 
 ### Guardar y retomar un borrador
 
-1. Marca **Manual** para consultar pendientes, borradores y caducadas. La bandeja
+1. Selecciona **Manual**, si el formulario ofrece ambas modalidades, para consultar
+   pendientes, borradores y caducadas. Si solo muestra **Manual**, su bandeja ya
+   aparece al abrir el formulario. La bandeja
    tiene las columnas **Nombre**, **Estado** y **Acción**. Revisa la fecha límite
    y el estado: borrador, ocupado o confirmando subida, entre otros.
 2. Pulsa **Auditar** en la fila de una grabación disponible. Se abre una ventana
