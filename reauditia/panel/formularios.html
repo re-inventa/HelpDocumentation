@@ -1965,19 +1965,24 @@ su propietario o las atribuciones de los resultados anteriores.</p>
 <ol>
 <li>Accede como Supervisor y abre un formulario de audio al que tengas acceso.</li>
 <li>En la sección <strong>Subir ficheros</strong>, situada después de los ítems del formulario,
-   verás <strong>Automática</strong> seleccionada por defecto. Marca <strong>Manual</strong> en los
-   botones de opción de <strong>Tipo de auditoría</strong>.</li>
+   consulta <strong>Tipo de auditoría</strong>. Si aparecen ambas opciones, <strong>Automática</strong>
+   está seleccionada inicialmente: marca <strong>Manual</strong>. Si el formulario muestra
+   solo <strong>Manual</strong>, ya estará seleccionada.</li>
 <li>Arrastra las grabaciones nuevas a la zona de carga o pulsa en ella para
    seleccionarlas desde tu equipo. Completa los metadatos del formulario, si
    están configurados, y pulsa el botón de subida para auditoría manual.</li>
-<li>Sigue el progreso de cada fichero. La bandeja aparece al seleccionar
-   <strong>Manual</strong>. Cuando se confirme la disponibilidad, podrás abrir la grabación
-   desde su fila.</li>
+<li>Sigue el progreso de cada fichero. La bandeja está visible mientras la
+   modalidad <strong>Manual</strong> está seleccionada, también si es la única disponible.
+   Cuando se confirme la disponibilidad, podrás abrir la grabación desde su fila.</li>
 </ol>
 <p>La modalidad se fija para esa carga. Los resultados anteriores no se convierten
 en auditorías manuales al cambiar el selector.</p>
 <p><strong>Automática</strong> y <strong>Manual</strong> son modalidades de cada carga en un formulario de
 audio; no son tipos distintos de formulario ni requieren preguntas distintas.
+Según la configuración del formulario, puede aparecer solo <strong>Automática</strong>, solo
+<strong>Manual</strong> o ambas opciones. Cuando aparece una sola, queda seleccionada al
+abrir el formulario. Sin una modalidad configurada se muestran ambas y se inicia
+en <strong>Automática</strong>. Este ajuste no convierte ni elimina las auditorías anteriores.
 En <strong>Automática</strong> se oculta la bandeja manual y se muestran los controles de
 <strong>Modo de carga</strong>, para subir archivos por separado o unirlos en un único audio.</p>
 <p>La opción Manual solo está disponible cuando todos los ítems activos son Sí/No
@@ -1988,8 +1993,10 @@ opciones de cada grabación se conservan tal como estaban al subirla.</p>
 transcripción ni evaluación automática, ni activa sus notificaciones de resultados.</p>
 <h3 id="guardar-y-retomar-un-borrador">Guardar y retomar un borrador<a class="headerlink" href="#guardar-y-retomar-un-borrador" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Marca <strong>Manual</strong> para consultar pendientes, borradores y caducadas. La bandeja
-   tiene las columnas <strong>Nombre</strong>, <strong>Estado</strong> y <strong>Acción</strong>. Revisa la fecha límite
+<li>Selecciona <strong>Manual</strong>, si el formulario ofrece ambas modalidades, para consultar
+   pendientes, borradores y caducadas. Si solo muestra <strong>Manual</strong>, su bandeja ya
+   aparece al abrir el formulario. La bandeja tiene las columnas <strong>Nombre</strong>,
+   <strong>Estado</strong> y <strong>Acción</strong>. Revisa la fecha límite
    y el estado: borrador, ocupado o confirmando subida, entre otros.</li>
 <li>Pulsa <strong>Auditar</strong> en la fila de una grabación disponible. Se abre una ventana
    con el reproductor y todas las preguntas. El botón no está disponible mientras
@@ -2044,9 +2051,10 @@ gestiona en segundo plano. Una auditoría finalizada conserva sus respuestas y
 su resultado aunque el audio ya no esté disponible. La bandeja muestra las
 caducadas para que puedas conocer su estado.</p>
 <h2 id="unir-varios-audios-en-una-sola-carga">Unir varios audios en una sola carga<a class="headerlink" href="#unir-varios-audios-en-una-sola-carga" title="Permanent link">&para;</a></h2>
-<p>En los formularios de audio puedes activar <strong>Unir en un único audio</strong> para
-evaluar varios segmentos consecutivos como una sola conversación.</p>
-<p>Esta preparación corresponde a la carga Automática.</p>
+<p>Si el formulario ofrece la modalidad <strong>Automática</strong>, puedes seleccionarla y
+activar <strong>Unir en un único audio</strong> para evaluar varios segmentos consecutivos
+como una sola conversación. Si solo ofrece <strong>Manual</strong>, estos controles no se
+muestran.</p>
 <ol>
 <li>Completa todos los metadatos obligatorios del formulario.</li>
 <li>Activa <strong>Unir en un único audio</strong> y selecciona al menos dos segmentos MP3 o
