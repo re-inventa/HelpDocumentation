@@ -80,9 +80,15 @@ Las marcas indican cuánto tiempo ha transcurrido desde el inicio del audio.
 
 Si hubo reintentos, para cada ítem se muestra su último resultado guardado
 dentro del periodo. Si un reintento solo actualizó algunos ítems, los demás
-conservan su último resultado disponible. En **Generar CSV**, los ítems
-exportados con evidencias tienen juntas las columnas de valor, justificación y
-evidencias, con las citas y sus intervalos en una sola celda.
+conservan su último resultado disponible.
+
+En **Generar CSV**, cada ítem tiene una columna de valor. La columna
+**Justificacion** aparece si al menos uno de los resultados incluidos para ese
+ítem contiene una justificación con texto. La columna **Evidencias** aparece
+si alguno tiene un resultado de extracción con evidencias, incluido **Dato no
+encontrado**. Las columnas presentes quedan juntas, en orden de valor,
+justificación y evidencias. La celda de evidencias reúne el estado y, si las
+hay, todas las citas con sus intervalos.
 
 ## Fichas de Evaluación
 
