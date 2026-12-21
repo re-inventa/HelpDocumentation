@@ -13,6 +13,19 @@ Puede incluir:
 
 El consumo puede agrupar distintas fases de un procesamiento. Para comparar dos periodos, utiliza las mismas fechas y espera a que los trabajos asociados hayan finalizado.
 
+## Descargar gastos
+
+Al abrir Cartera verás seleccionados **hoy y los seis días anteriores**.
+Si abres un enlace con otras fechas, se conserva ese periodo.
+
+Elige **Desde** y **Hasta** y pulsa **Descargar gastos**. El archivo `Usage.csv`
+incluye solo los movimientos de esas fechas, incluidos el primer día y el último.
+
+Puedes elegir fechas de cualquier antigüedad y descargar **hasta 30 días por vez**.
+Para consultar un periodo más largo, cambia las fechas y descarga cada tramo por separado.
+
+Si no hay movimientos, verás un aviso. Puedes seleccionar otro periodo y volver a intentarlo.
+
 ## Auditorías manuales
 
 La modalidad Manual de un formulario de audio no exige saldo ni consume cuotas
