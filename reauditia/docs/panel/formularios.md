@@ -249,8 +249,13 @@ Antes de guardar, revisa:
 | `timeZone` | La zona horaria que determina la fecha de las carpetas; por ejemplo, `Europe/Madrid`. |
 
 El proceso crea las carpetas de salida al publicar el audio. La fecha corresponde
-a la recepción del fichero, aunque la publicación termine más tarde. El nombre
-del resultado incluye un identificador del trabajo y el idioma de destino.
+a la recepción del fichero, aunque la publicación termine más tarde.
+
+El WAV conserva el nombre original sin la última extensión y añade el identificador
+completo del trabajo y el sufijo `_es.wav`. Por ejemplo, si subes `llamada.v2.mp3`,
+recibirás un archivo como `llamada.v2_12345678-1234-4567-89ab-123456789abc_es.wav`.
+Si procesas dos grabaciones con el mismo nombre, el identificador permite distinguirlas.
+Un reintento del mismo trabajo conserva el nombre de salida.
 
 La fuente aporta la autorización de Microsoft; no necesitas crear una regla de
 subida automática para hacer una carga manual. No incluyas contraseñas, claves
