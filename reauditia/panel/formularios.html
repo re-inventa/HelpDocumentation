@@ -2211,8 +2211,12 @@ La configuración contiene dos pasos, en este orden: <code>doblaje</code> y
 </tbody>
 </table>
 <p>El proceso crea las carpetas de salida al publicar el audio. La fecha corresponde
-a la recepción del fichero, aunque la publicación termine más tarde. El nombre
-del resultado incluye un identificador del trabajo y el idioma de destino.</p>
+a la recepción del fichero, aunque la publicación termine más tarde.</p>
+<p>El WAV conserva el nombre original sin la última extensión y añade el identificador
+completo del trabajo y el sufijo <code>_es.wav</code>. Por ejemplo, si subes <code>llamada.v2.mp3</code>,
+recibirás un archivo como <code>llamada.v2_12345678-1234-4567-89ab-123456789abc_es.wav</code>.
+Si procesas dos grabaciones con el mismo nombre, el identificador permite distinguirlas.
+Un reintento del mismo trabajo conserva el nombre de salida.</p>
 <p>La fuente aporta la autorización de Microsoft; no necesitas crear una regla de
 subida automática para hacer una carga manual. No incluyas contraseñas, claves
 ni tokens en el JSON.</p>
