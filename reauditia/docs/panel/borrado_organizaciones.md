@@ -1,85 +1,99 @@
 # Borrado de organizaciones
 
-El borrado definitivo retira una organización que lleva tiempo inactiva, sin
-interacción ni trabajo en curso. Solo puede solicitarlo una cuenta
-**Superadmin** desde **Administración > Organizaciones**.
+Desde **Administración > Organizaciones**, una cuenta con el rol
+[Superadmin](roles-permisos.md) puede borrar una organización que ya no esté en uso.
+La baja afecta solo al entorno en el que la solicitas. Comprueba el entorno y el
+nombre antes de confirmar. No puedes borrar la organización de tu propia cuenta.
 
-!!! danger "Acción irreversible"
-    La confirmación inicia una baja definitiva. No hay una opción para cancelar
-    la solicitud ni restaurar la organización desde la aplicación.
+!!! danger "El borrado es irreversible"
+    Una vez registrada la solicitud, no podrás cancelarla ni restaurar la
+    organización desde la aplicación.
 
 ## Qué se elimina y qué se conserva
 
-El alcance incluye usuarios, movimientos económicos, formularios, resultados,
-configuraciones de ingesta, ficheros, analítica y archivo histórico de la
-organización. También incluye sus copias de seguridad y los recursos de Azure
-asociados exclusivamente a ella, si existen. Se comprueba tanto el origen como
-la **continuidad**, la copia operativa mantenida en un segundo destino.
+ReAuditIA elimina de su base de datos la organización y sus registros propios,
+entre ellos los usuarios, formularios, resultados de auditorías y movimientos
+de saldo. En el **paso 31 de 38** también elimina las copias de registros
+borrados anteriormente que se pueden atribuir a esa organización.
 
-Se conservan los datos y recursos de otras organizaciones, los recursos
-compartidos y los ficheros originales de los sistemas externos, como FTP o
-SharePoint. Eliminar una copia gestionada por ReAuditIA no borra ese original.
-
-!!! info "Organización borrada y seguimiento de copias"
-    La aplicación muestra **Organización borrada** en cuanto se han retirado sus
-    datos de origen y recursos activos. Las copias que Azure confirma como
-    borradas pueden seguir recuperables durante su retención: esto no retrasa
-    la baja ni mantiene la organización pendiente de borrar. La propagación
-    a continuidad y las copias de recuperación se siguen comprobando aparte.
+Por ejemplo, **se elimina el registro de una auditoría y se conserva su audio**.
+También se conservan los demás archivos, los servicios externos, las copias de
+seguridad y el histórico mensual. Los datos de otras organizaciones y las
+configuraciones que estas siguen utilizando se mantienen.
 
 ## Solicitar el borrado
 
-1. Entra con una cuenta Superadmin y abre **Administración > Organizaciones**.
-2. Localiza la organización y pulsa **Eliminar**. No puedes borrar la
-   organización de tu propia cuenta.
-3. Revisa el nombre, los recuentos y la fecha del último trabajo registrado.
-   Si no se puede cargar el inventario o existe trabajo en curso, el borrado
-   queda bloqueado.
-4. Confirma que la organización lleva tiempo inactiva, sin interacción ni
-   trabajo en curso. La fecha mostrada ayuda a revisarlo; no sustituye esa
-   comprobación ni establece un plazo automático de días.
-5. Escribe el nombre exacto que aparece, respetando espacios y mayúsculas.
-6. Pulsa **Solicitar borrado irreversible**.
-7. En la parte inferior de **Administración > Organizaciones**, consulta la sección
-   **Borrado de organizaciones** para seguir la solicitud.
+1. Abre **Administración > Organizaciones** y pulsa **Eliminar** en la fila de la organización.
+2. Revisa el nombre, los cuatro recuentos y la actividad de la vista previa.
+3. Si la organización ha dejado de trabajar, marca la casilla **Confirmo que la organización ya no está en uso**.
+4. Escribe su nombre exacto, respetando los espacios y las mayúsculas.
+5. Pulsa **Solicitar borrado irreversible** una sola vez. El proceso continúa automáticamente aunque cierres la página.
 
-Puedes usar **Cancelar** antes de confirmar. Tras registrar la solicitud se
-bloquean nuevos accesos de carga y su renovación; una URL de carga emitida
-antes no se considera revocada por el mero registro de la solicitud.
+### Cómo interpretar la vista previa
 
-El proceso coordina el cierre de las subidas automáticas, el archivo histórico,
-las notificaciones y la copia de continuidad. Una operación automática pendiente
-puede impedir que avance hasta que se compruebe su finalización.
+Supongamos que vas a borrar **Empresa Norte**. Estos son los datos que podrías ver al abrir la ventana.
+
+| Dato | Ejemplo | Qué cuenta |
+| --- | ---: | --- |
+| Usuarios | 15 | Cuentas que pertenecen a la organización. |
+| Formularios | 8 | Formularios de esas cuentas. |
+| Trabajos de audio | 2.450 | Trabajos registrados para esos formularios. |
+| Flujos | 12 | Ejecuciones de flujos asociadas a la organización o a sus formularios. |
+
+Estas cifras describen la actividad y el tamaño de la organización. **Sumarlas
+no indica cuántos registros se eliminarán**. Un solo trabajo puede tener varios
+resultados de auditoría.
+
+En el ejemplo, **Última actividad registrada** muestra el 15/11/2026 a las 10:30
+y **Trabajos, flujos y análisis activos** muestra **0**. La fecha corresponde
+al trabajo, flujo o análisis más reciente. El cero indica que en ese momento
+no había ninguno en curso.
+
+!!! note "La actividad se consulta una vez al abrir la ventana"
+    Si empieza un trabajo mientras decides, la cifra seguirá en cero.
+    Si termina uno que figuraba como activo, el botón seguirá deshabilitado.
+    Pulsa **Cancelar** y vuelve a pulsar **Eliminar** para ver los datos actuales.
+
+Si la vista previa sigue cargando, ha fallado o muestra trabajo activo, no podrás
+confirmar. También debes marcar la casilla y escribir el nombre exacto. Si ya
+hay una solicitud, consulta su estado en el historial.
 
 ## Seguimiento y reintentos
 
-Puedes recargar la página y volver a **Borrado de organizaciones**, aunque la
-organización ya no aparezca arriba. Pulsa **Ver estado de #…** o guarda el enlace
-de la página después de seleccionar la solicitud para volver a ella.
-
-| Fase | Qué significa |
+| Mensaje | Qué significa |
 | --- | --- |
-| Solicitud registrada | El cierre está registrado; el proceso puede seguir pendiente de arrancar |
-| Inventario preparado | Se han identificado los datos y recursos que debe comprobar el borrado |
-| Borrando datos | La eliminación avanza conservando el progreso confirmado |
-| Organización borrada | Se han retirado los datos de origen y recursos activos; pueden continuar las comprobaciones de continuidad y copias |
+| **Solicitud registrada** | La organización deja de admitir trabajos nuevos. Un trabajo que ya había empezado puede terminar. |
+| **Borrado en curso** | Los registros se eliminan por lotes. Mientras el proceso avanza, el detalle abierto se actualiza cada cinco segundos. |
+| **Borrado completado** | Se ha confirmado el último lote del paso 38 y la organización desaparece del listado activo. El resultado queda en el historial. |
 
-El listado se actualiza automáticamente al completarse la baja. El detalle
-conserva el recuento de filas eliminadas y muestra los recursos pendientes
-durante el borrado. Después muestra las copias en seguimiento y su próxima
-comprobación; al terminar ese seguimiento indica **Seguimiento finalizado**
-con su fecha. No son un porcentaje ni una estimación del tiempo restante.
-Una solicitud registrada o un reintento aceptado todavía no equivale a la baja.
+### Cómo leer el avance
 
-Si no se pudo iniciar el proceso o una comprobación falla, pulsa
-**Reintentar borrado** en la misma solicitud. El reintento conserva el progreso;
-no crea otra baja ni vuelve a eliminar lo ya confirmado. Si la organización
-ya está borrada y falla una comprobación, la acción es **Reintentar comprobación**.
-Una mera retención de copias no requiere reintentar el borrado.
-Con la organización ya borrada, la acción solo aparece ante un error real;
-desaparece al finalizar el seguimiento y no se ofrece por una espera normal.
+> **Empresa Norte (#21) · Borrado en curso**<br>
+> Borrando resultados de auditorías. Paso 18 de 38.<br>
+> 148.500 registros eliminados directamente · Tiempo transcurrido de 4 min 32 s
 
-Si el estado pide revisar permisos, configuración o inventario, o no puedes
-consultarlo, contacta con [Soporte](incidencias.md#pedir-soporte). Conserva el
-identificador de la solicitud, la hora y el mensaje visible. No recrees la
-organización para resolver un error ni envíes credenciales o enlaces privados.
+El **paso 18 de 38** indica qué se está borrando. Los pasos pueden durar tiempos
+distintos, por lo que su número no permite calcular cuánto falta.
+El contador suma los registros eliminados directamente en cada lote confirmado.
+En el paso 31 también suma las copias eliminadas. Si al borrar un registro
+desaparecen otros automáticamente, esos otros quedan fuera del recuento.
+
+Si ves la fecha del próximo intento, espera. Si aparece **Reintentar borrado**
+o un aviso de permisos, consulta [qué hacer en cada caso](incidencias.md#un-borrado-de-organizacion-no-termina).
+
+### Cómo consultar el resultado más tarde
+
+Si vuelves horas después, abre **Administración > Organizaciones** y baja hasta
+**Borrado de organizaciones**. Busca el nombre y el número de la organización,
+aunque ya no figure en el listado activo. En el ejemplo, pulsa **Ver estado de #21**.
+Si no encuentras la solicitud, pulsa **Solicitudes anteriores**.
+
+Solo las cuentas con el rol **Superadmin** pueden consultar el historial.
+Las solicitudes **no caducan automáticamente**. En cada entrada encontrarás
+el nombre y el identificador de la organización, el resultado, quién solicitó
+el borrado y el identificador de la solicitud.
+
+También verás cuántos registros se eliminaron directamente y cuándo empezó
+y terminó el borrado. El tiempo transcurrido incluye las esperas.
+
+**Cerrar seguimiento** cierra el detalle. El borrado sigue su curso.

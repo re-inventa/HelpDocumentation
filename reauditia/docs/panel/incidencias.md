@@ -96,21 +96,44 @@ procesamiento posterior de un fallo durante la unión.
 
 ## Un borrado de organización no termina
 
-- Consulta la misma solicitud en **Administración > Organizaciones > Borrado de
-  organizaciones**; sigue disponible al recargar y después de desaparecer la
-  organización del listado.
-- Si muestra **Organización borrada**, la baja operativa ya ha terminado.
-  Las comprobaciones de continuidad y las copias recuperables pueden seguir
-  en seguimiento; revisa el mensaje y la próxima comprobación. La retención
-  por sí sola no requiere repetir el borrado.
-- Si no arrancó o falla antes de la baja, usa **Reintentar borrado**. Si ya está borrada
-  y falla una comprobación, usa **Reintentar comprobación** cuando se ofrezca.
-  Conserva el progreso. No recrees la organización para resolverlo.
-- Si pide revisar permisos, configuración o inventario, solicita soporte con el
-  identificador de la solicitud, la hora y el mensaje visible.
+Abre **Administración > Organizaciones** y baja hasta **Borrado de organizaciones**.
+Pulsa **Ver estado de #…** junto al nombre de la organización. Si has cerrado
+la página, puedes recuperar el seguimiento desde aquí.
 
-Consulta [Borrado de organizaciones](borrado_organizaciones.md) para interpretar
-las fases y revisar las condiciones de uso.
+### Si todavía no has podido confirmar
+
+- **Hay trabajo en curso.** Espera a que termine. Cierra la ventana y vuelve a pulsar **Eliminar** para actualizar la actividad.
+- **La vista previa no se carga o el nombre ha cambiado.** Vuelve a abrir la ventana, comprueba los datos y escribe el nombre exacto que aparece.
+- **Hay otra operación en curso.** Espera a que termine y vuelve a abrir la ventana antes de confirmar.
+
+### Si la solicitud ya está registrada
+
+| Qué ves en el seguimiento | Qué debes hacer |
+| --- | --- |
+| **Solicitud registrada** o **Borrado en curso** | El proceso sigue en marcha. Puedes cerrar la página y volver más tarde. |
+| **El borrado continuará automáticamente el…** | Espera hasta la fecha y hora indicadas. El proceso continuará con la misma solicitud. |
+| **No se pudo confirmar el envío** o **Borrado interrumpido** | Si aparece **Reintentar borrado**, úsalo cuando se haya resuelto la causa. Continúa la misma solicitud desde el último avance guardado. |
+| **Borrado detenido por falta de permisos** | El proceso no puede eliminar los datos del paso indicado. No habrá otro intento automático ni aparecerá **Reintentar borrado**. Contacta con soporte. |
+| **Borrado completado** | El borrado ha terminado. El resultado sigue disponible en el historial. |
+
+Si falla el último lote, se conserva el avance de los lotes anteriores.
+La organización sigue sin admitir trabajos nuevos hasta que se complete la baja.
+Si falla la actualización de la pantalla, cierra el seguimiento y vuelve a abrirlo
+para consultar el último avance guardado.
+
+### Si faltan permisos
+
+El detalle y el historial conservan el mensaje al volver a entrar. Por ejemplo,
+si el proceso se detiene al eliminar las copias de registros anteriores, verás este aviso.
+
+> Borrado detenido en el paso 31 de 38. El proceso no tiene permiso para eliminar las copias de auditoría. Contacta con soporte.
+
+Envía a [Soporte](#pedir-soporte) el **identificador que figura junto a Solicitud**,
+la fecha y hora del aviso y el mensaje visible. Omite los datos personales,
+las credenciales y los enlaces privados.
+
+Consulta [Borrado de organizaciones](borrado_organizaciones.md) para revisar
+qué se elimina y cómo interpretar el paso y el contador de registros.
 
 ## Pedir soporte
 
