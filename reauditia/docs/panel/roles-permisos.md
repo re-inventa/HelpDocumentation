@@ -19,9 +19,10 @@ El registro crea la cuenta con rol **Supervisor**. El cambio a Administrador deb
 Esta indicación se refiere al Administrador de la propia organización. Superadmin
 corresponde a la administración global del servicio y no se obtiene con el registro.
 
-El borrado definitivo está reservado a Superadmin; ser Administrador de una
-organización no concede ese permiso. Consulta [Borrado de organizaciones](borrado_organizaciones.md)
-para revisar su alcance irreversible y las condiciones de confirmación.
+Solo una cuenta con el rol **Superadmin** puede solicitar el borrado de una
+organización inactiva y consultar el historial de solicitudes. No puedes borrar
+tu propia organización. Consulta [Borrado de organizaciones](borrado_organizaciones.md)
+para saber qué se elimina y dónde encontrar el resultado.
 
 ## Acceso compartido a formularios
 
