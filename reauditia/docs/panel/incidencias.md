@@ -110,9 +110,10 @@ la página, puedes recuperar el seguimiento desde aquí.
 
 | Qué ves en el seguimiento | Qué debes hacer |
 | --- | --- |
-| **Solicitud registrada** o **Borrado en curso** | El proceso sigue en marcha. Puedes cerrar la página y volver más tarde. |
+| **Solicitud registrada** | La solicitud está guardada. Si otra baja se está procesando, espera a que termine o se detenga por un error. Si no avanza y no ves un próximo intento ni un botón para reintentar, comunica el identificador de la solicitud a soporte. |
+| **Borrado en curso** | El borrado ha comenzado. Puedes cerrar la página y consultar el avance más tarde. |
 | **El borrado continuará automáticamente el…** | Espera hasta la fecha y hora indicadas. El proceso continuará con la misma solicitud. |
-| **No se pudo confirmar el envío** o **Borrado interrumpido** | Si aparece **Reintentar borrado**, úsalo cuando se haya resuelto la causa. Continúa la misma solicitud desde el último avance guardado. |
+| **No se pudo confirmar el envío** o **Borrado interrumpido** | Si aparece **Reintentar borrado**, úsalo cuando se haya resuelto la causa. Cualquier Superadmin autorizado puede hacerlo desde el historial, incluso en otro navegador. Se conserva el avance de la misma solicitud. |
 | **Borrado detenido por falta de permisos** | El proceso no puede eliminar los datos del paso indicado. No habrá otro intento automático ni aparecerá **Reintentar borrado**. Contacta con soporte. |
 | **Borrado completado** | El borrado ha terminado. El resultado sigue disponible en el historial. |
 

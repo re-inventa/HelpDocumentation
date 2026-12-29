@@ -27,7 +27,7 @@ configuraciones que estas siguen utilizando se mantienen.
 2. Revisa el nombre, los cuatro recuentos y la actividad de la vista previa.
 3. Si la organización ha dejado de trabajar, marca la casilla **Confirmo que la organización ya no está en uso**.
 4. Escribe su nombre exacto, respetando los espacios y las mayúsculas.
-5. Pulsa **Solicitar borrado irreversible** una sola vez. El proceso continúa automáticamente aunque cierres la página.
+5. Pulsa **Solicitar borrado irreversible** una sola vez. Comprueba el estado en el historial. Una vez enviado, el borrado continúa aunque cierres la página.
 
 ### Cómo interpretar la vista previa
 
@@ -62,7 +62,7 @@ hay una solicitud, consulta su estado en el historial.
 
 | Mensaje | Qué significa |
 | --- | --- |
-| **Solicitud registrada** | La organización deja de admitir trabajos nuevos. Un trabajo que ya había empezado puede terminar. |
+| **Solicitud registrada** | La organización ya no admite trabajos nuevos. La solicitud puede estar esperando su turno. Solo se procesa una organización a la vez en cada entorno. |
 | **Borrado en curso** | Los registros se eliminan por lotes. Mientras el proceso avanza, el detalle abierto se actualiza cada cinco segundos. |
 | **Borrado completado** | Se ha confirmado el último lote del paso 38 y la organización desaparece del listado activo. El resultado queda en el historial. |
 
@@ -96,4 +96,4 @@ el borrado y el identificador de la solicitud.
 También verás cuántos registros se eliminaron directamente y cuándo empezó
 y terminó el borrado. El tiempo transcurrido incluye las esperas.
 
-**Cerrar seguimiento** cierra el detalle. El borrado sigue su curso.
+**Cerrar seguimiento** cierra el detalle. Si el envío quedó pendiente, cualquier Superadmin autorizado puede retomarlo desde el historial en otra sesión con **Reintentar borrado**.
